@@ -1,0 +1,6 @@
+/* Illustration: CommunicationVisual. Decorative; animation via CSS/SMIL (paused for reduced motion by VisualFrame). */
+export default function CommunicationVisual() {
+  return (
+    <svg viewBox="0 0 120 80"><rect x="6" y="10" width="68" height="44" rx="5" fill="#0D1220" stroke="#3B82F6"/><rect x="12" y="16" width="26" height="3" rx="1.5" fill="#22D3EE" opacity=".8"/><rect className="gr" style={{animationDelay:"0s"}} x="14" y="36" width="6" height="12" fill="#3B82F6" opacity=".75"/><rect className="gr" style={{animationDelay:"0.35s"}} x="24" y="28" width="6" height="20" fill="#3B82F6" opacity=".75"/><rect className="gr" style={{animationDelay:"0.7s"}} x="34" y="33" width="6" height="15" fill="#3B82F6" opacity=".75"/><rect className="gr" style={{animationDelay:"1.0499999999999998s"}} x="44" y="22" width="6" height="26" fill="#3B82F6" opacity=".75"/><path d="M52 24h16M52 31h12" stroke="#3b4a66" strokeWidth="2"/><path d="M40 54v10M30 64h20" stroke="#3b4a66" strokeWidth="2"/><rect x="92" y="22" width="11" height="22" rx="5.5" fill="#16203a" stroke="#8B5CF6"/><path d="M88 38a9.5 9.5 0 0 0 19 0M97.500 47.500V58M91 58h13" fill="none" stroke="#8B5CF6"/><path className="fd" d="M74 32C82 32 86 33 90 33" stroke="#22D3EE" fill="none"/><path className="pu" d="M110 28q5 6 0 12M114 24q8 10 0 20" fill="none" stroke="#22D3EE"/></svg>
+  );
+}

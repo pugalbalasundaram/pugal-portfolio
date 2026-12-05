@@ -1,0 +1,6 @@
+/* Illustration: FormGenProVisual. Decorative; animation via CSS/SMIL (paused for reduced motion by VisualFrame). */
+export default function FormGenProVisual() {
+  return (
+    <><div style={{position:"absolute",inset:"7%",display:"flex",gap:"4%"}}><div style={{flex:"1",display:"flex",flexDirection:"column",gap:"10px",justifyContent:"center"}}><i style={{alignSelf:"flex-start",padding:"8px 14px",borderRadius:"14px 14px 14px 2px",background:"rgba(59,130,246,.25)",fontSize:".8rem",fontStyle:"normal"}}>Create a feedback form</i><i style={{alignSelf:"flex-end",padding:"8px 14px",borderRadius:"14px 14px 2px 14px",background:"rgba(139,92,246,.28)",fontSize:".8rem",fontStyle:"normal"}}>Adding name, email, rating</i><i style={{height:"34px",borderRadius:"10px",border:"1px solid var(--bd)",background:"var(--bg2)"}}></i></div><div style={{flex:"1",display:"flex",flexDirection:"column",gap:"10px",justifyContent:"center"}}><i className="pn" style={{height:"30px",borderRadius:"8px",border:"1px solid var(--cy)"}}></i><i className="pn" style={{height:"30px",borderRadius:"8px",border:"1px solid var(--cy)",animationDelay:".5s"}}></i><i className="pn" style={{height:"30px",width:"60%",borderRadius:"8px",border:"1px solid var(--cy)",animationDelay:"1s"}}></i><i style={{height:"28px",width:"40%",borderRadius:"999px",background:"var(--ac)"}}></i></div></div></>
+  );
+}
